@@ -190,6 +190,13 @@ img { max-width: 100%; display: block; }
   color: var(--accent);
 }
 
+.hero-intro {
+  max-width: 52ch;
+  margin: -12px 0 28px;
+  font-size: 18px;
+  color: var(--ink-60);
+}
+
 .hero h1 {
   font-family: var(--font-display);
   font-weight: 500;
